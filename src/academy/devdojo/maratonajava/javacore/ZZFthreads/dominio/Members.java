@@ -41,6 +41,7 @@ public class Members {
         open = false;
         synchronized (this.emails){
             System.out.println(Thread.currentThread().getName() + "Notificando todo mundo que não estamos pegando mais emails");
+            this.emails.notifyAll();
         }
     }
 }
