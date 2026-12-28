@@ -1,0 +1,13 @@
+package main.java.devdojo.maratonajava.javacore.Lclassesabstratas.dominio;
+
+public class Gerente extends Funcionario{
+    public Gerente(String nome, double salario) {
+        super(nome, salario);
+    }
+
+    @Override
+    public void calcBonus() {
+        this.salario = this.salario + this.salario * 0.2;
+    }
+
+}

@@ -1,0 +1,17 @@
+package main.java.devdojo.maratonajava.javacore.ZZHpadroesdeprojeto.test;
+
+import main.java.devdojo.maratonajava.javacore.ZZHpadroesdeprojeto.dominio.AircraftSingletonEager;
+
+public class AircraftSingletonEagerTest01 {
+    public static void main(String[] args) {
+        bookSeat("1A");
+        bookSeat("1A");
+    }
+
+    private static void bookSeat(String seat){
+        System.out.println(AircraftSingletonEager.getInstance());
+        // Now, we cant use Object o = new Object(); We can only call the INSTANCE of the Object
+        AircraftSingletonEager aircraftSingletonEager = AircraftSingletonEager.getInstance();
+        System.out.println(aircraftSingletonEager.bookSeat(seat));
+    }
+}

@@ -1,0 +1,11 @@
+package main.java.devdojo.maratonajava.javacore.Ycolecoes.test;
+
+import main.java.devdojo.maratonajava.javacore.Ycolecoes.dominio.Smartphone;
+
+public class EqualsTest01 {
+    public static void main(String[] args) {
+        Smartphone phone1 = new Smartphone("1ABC1", "iPhone");
+        Smartphone phone2 = new Smartphone("1ABC1", "iPhone");
+        System.out.println(phone1.equals(phone2));
+    }
+}

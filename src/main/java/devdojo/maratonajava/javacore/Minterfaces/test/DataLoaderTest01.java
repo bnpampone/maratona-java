@@ -1,0 +1,22 @@
+package main.java.devdojo.maratonajava.javacore.Minterfaces.test;
+
+import main.java.devdojo.maratonajava.javacore.Minterfaces.dominio.DataLoader;
+import main.java.devdojo.maratonajava.javacore.Minterfaces.dominio.DatabaseLoader;
+import main.java.devdojo.maratonajava.javacore.Minterfaces.dominio.FileLoader;
+
+public class DataLoaderTest01 {
+    public static void main(String[] args) {
+        DatabaseLoader data = new DatabaseLoader();
+        FileLoader file = new FileLoader();
+        data.load();
+        file.load();
+        data.remove();
+        file.remove();
+
+        data.checkPermission();
+        file.checkPermission();
+
+        DatabaseLoader.retriveMaxDataSize();
+        DataLoader.retriveMaxDataSize();
+    }
+}
